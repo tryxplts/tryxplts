@@ -3,7 +3,7 @@ spydir@dev:~$ whoami
 game systems / security tooling / reverse engineering
 
 spydir@dev:~$ status
-building low-level tools, breaking binaries, shipping what survives
+RE tooling, game internals, small systems projects
 ```
 
 - **site** — [tryxplts.github.io](https://tryxplts.github.io)
@@ -18,4 +18,5 @@ building low-level tools, breaking binaries, shipping what survives
 **[tryxplts.github.io](https://github.com/tryxplts/tryxplts.github.io)** — personal site, terminal toy, whatever is on the bench.
 
 <sub>Most work stays private. This page is the index.</sub>
+
 
