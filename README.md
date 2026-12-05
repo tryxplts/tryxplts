@@ -1,20 +1,7 @@
-﻿```console
-spydir@dev:~$ whoami
-game systems / security tooling / reverse engineering
+﻿# spydir
 
-spydir@dev:~$ status
-RE tooling, game internals, small systems projects
-```
+security research / reverse engineering / game systems
 
-- **site** — [tryxplts.github.io](https://tryxplts.github.io)
-- **github** — [@tryxplts](https://github.com/tryxplts)
-- **discord** — `securityreasons`
-- **stack** — C++ · C · x86-64 · Python · Lua · JavaScript · PowerShell · Linux · Windows
+C++ · C · x86-64 · Python · Lua · JavaScript
 
-## Public
-
-**[tryxplts.github.io](https://github.com/tryxplts/tryxplts.github.io)** — personal site, terminal toy, whatever is on the bench.
-
-<sub>Most work stays private. This page is the index.</sub>
-
-
+[tryxplts.github.io](https://tryxplts.github.io) · `securityreasons`
