@@ -1,34 +1,20 @@
-<div align="center">
+```console
+spydir@dev:~$ whoami
+game systems / security tooling / reverse engineering
 
-<img src="assets/banner.png" width="100%" alt="banner" />
+spydir@dev:~$ status
+building low-level tools, breaking binaries, shipping what survives
+```
 
-# spydir
+- **site** — [tryxplts.github.io](https://tryxplts.github.io)
+- **github** — [@tryxplts](https://github.com/tryxplts)
+- **discord** — `securityreasons`
+- **stack** — C++ · C · x86-64 · Python · Lua · JavaScript · PowerShell · Linux · Windows
 
-<p>
-  <a href="https://tryxplts.github.io/">
-    <img src="https://img.shields.io/badge/Website-tryxplts.github.io-6E56CF?style=flat-square&logo=github&logoColor=white" alt="Website" />
-  </a>
-  <a href="https://github.com/tryxplts?tab=repositories"><img src="https://img.shields.io/badge/Repos-2B2B2B?style=flat-square&logo=github" alt="Repos" /></a>
-  <a href="https://github.com/tryxplts?tab=followers"><img src="https://img.shields.io/badge/Followers-6E56CF?style=flat-square&logo=github" alt="Followers" /></a>
-  <a href="https://github.com/tryxplts?tab=stars"><img src="https://img.shields.io/badge/Stars-E91E63?style=flat-square&logo=github" alt="Stars" /></a>
-</p>
+## Public
 
----
+**[r6-internal-example-](https://github.com/tryxplts/r6-internal-example-)** — internal R6 example, built with Barry. Kept public as a reference.
 
-## Languages & Technologies
+**[tryxplts.github.io](https://github.com/tryxplts/tryxplts.github.io)** — personal site, terminal toy, whatever is on the bench.
 
-<p>
-  <img src="assets/icons/cpp.svg" width="46" height="46" alt="C++" title="C++" />
-  <img src="assets/icons/c.svg" width="46" height="46" alt="C" title="C" />
-  <img src="assets/icons/asm.svg" width="46" height="46" alt="Assembly" title="x86-64" />
-  <img src="assets/icons/python.svg" width="46" height="46" alt="Python" title="Python" />
-  <img src="assets/icons/lua.svg" width="46" height="46" alt="Lua" title="Lua" />
-  <img src="assets/icons/js.svg" width="46" height="46" alt="JavaScript" title="JavaScript" />
-  <img src="assets/icons/powershell.svg" width="46" height="46" alt="PowerShell" title="PowerShell" />
-  <img src="assets/icons/linux.svg" width="46" height="46" alt="Linux" title="Linux" />
-  <img src="assets/icons/git.svg" width="46" height="46" alt="Git" title="Git" />
-</p>
-
-<p><strong>Reverse Engineering &bull; Security Research &bull; Development</strong></p>
-
-</div>
+<sub>Most work stays private. This page is the index.</sub>
