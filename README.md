@@ -1,6 +1,6 @@
 # spydir
 
-i reverse engineer games and write tools.
+i make random things or something. idk.
 
 C++ · C · x86-64 · Python · Lua · JavaScript
 
