@@ -1,6 +1,6 @@
 # spydir
 
-game systems, security tooling. i vibe code.
+i reverse engineer games and write tools.
 
 C++ · C · x86-64 · Python · Lua · JavaScript
 
