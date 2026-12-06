@@ -1,7 +1,7 @@
-﻿# spydir
+# spydir
 
-security research / reverse engineering / game systems
+game systems, security tooling. i vibe code.
 
 C++ · C · x86-64 · Python · Lua · JavaScript
 
-[tryxplts.github.io](https://tryxplts.github.io) · `securityreasons`
+[tryxplts.github.io](https://tryxplts.github.io) · `@securityreasons`
